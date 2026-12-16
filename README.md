@@ -29,7 +29,7 @@ GitHub's behaviour rather than Diverge's.
 
 ## The two projects these came from
 
-- **[local-llm-keyring](https://github.com/josephgarrigan/local-llm-keyring)** — a Diverge tool image
+- **[local-llm-keyring](https://github.com/HAL-fm/local-llm-keyring)** — a Diverge tool image
   holding the connection to one *local* OpenAI-compatible model server (Ollama, vLLM, llama.cpp,
   LM Studio, LiteLLM). Verified through Diverge against Ollama on a GPU: health check, model list, a
   real completion, the credential lifecycle, and an agent calling it. Its README separates what was
